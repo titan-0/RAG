@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+pinecone[grpc]
+google-generativeai
+PyPDF2
+langchain-text-splitters
+python-multipart
+sentence-transformers
+torch
